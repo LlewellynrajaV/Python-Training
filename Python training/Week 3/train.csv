@@ -1,0 +1,526 @@
+text,category,priority
+heads up: authenticator app reset needed for my login (#1222) - blocking our workflow right now,account,medium
+need help - api returning 500 error on webhook requests (#1790) - let me know what you need,billing,urgent
+"hi support, credit card payment failed at checkout. let me know what you need (ref #1361)",technical,low
+"unable to transfer account ownership to colleague [#1773], please check when convenient",account,medium
+support request: looking to deactivate my user profile. blocking our workflow right now (ref #1105),billing,high
+"auto renewal charged after i cancelled [#1861], let me know what you need",technical,urgent
+"requesting custom date range in reports [#1511], happened again today",feature_request,low
+"looking to deactivate my user profile [#1807], tried refreshing and still same",account,low
+"hello team, auto renewal charged after i cancelled (#1269) - tried refreshing and still same",technical,low
+quick question: session logs out unexpectedly every few minutes (#1435) - let me know what you need,feature_request,high
+"hi support, cannot login even after resetting password. seeing this on chrome and edge (ref #1507)",technical,low
+"cannot login even after resetting password [#1463], please check when convenient",feature_request,medium
+need help - wrong plan amount billed to my account (#1003) - please check when convenient,billing,high
+"hi support, requesting an itemized receipt for accounting (#1143) - happened again today",technical,high
+heads up: unable to download tax invoice for last quarter. happened again today (ref #1292),account,urgent
+"hi support, requesting an itemized receipt for accounting (#1591) - seeing this on chrome and edge",account,medium
+"hello team, unable to transfer account ownership to colleague. seeing this on chrome and edge (ref #1499)",feature_request,high
+support request: add keyboard shortcuts for faster navigation (#1326) - blocking our workflow right now,billing,medium
+heads up: api returning 500 error on webhook requests. blocking our workflow right now (ref #1769),feature_request,high
+support request: need to add two factor authentication. please check when convenient (ref #1142),technical,medium
+"hi support, app crashes immediately after opening on mobile (#1751) - seeing this on chrome and edge",account,urgent
+heads up: can we get slack notifications for alerts (#1413) - blocking our workflow right now,account,high
+"cannot login even after resetting password [#1106], seeing this on chrome and edge",billing,urgent
+"hi support, file export gets stuck at 80 percent. tried refreshing and still same (ref #1862)",technical,medium
+"allow exporting filtered table views to pdf [#1710], tried refreshing and still same",account,high
+heads up: app crashes immediately after opening on mobile. happened again today (ref #1284),feature_request,low
+"need to add two factor authentication [#1324], please check when convenient",billing,low
+"requesting custom date range in reports [#1412], happened again today",feature_request,medium
+heads up: syncing data takes too long and times out (#1539) - tried refreshing and still same,account,low
+quick question: auto renewal charged after i cancelled (#1372) - let me know what you need,billing,urgent
+need help - syncing data takes too long and times out. let me know what you need (ref #1082),account,high
+support request: wrong plan amount billed to my account (#1765) - please check when convenient,technical,medium
+"api returning 500 error on webhook requests [#1821], happened again today",billing,medium
+heads up: looking to deactivate my user profile (#1043) - tried refreshing and still same,feature_request,low
+"file export gets stuck at 80 percent [#1680], tried refreshing and still same",feature_request,high
+need help - file export gets stuck at 80 percent. blocking our workflow right now (ref #1712),account,medium
+"need to add two factor authentication [#1582], blocking our workflow right now",feature_request,medium
+support request: cannot login even after resetting password. please check when convenient (ref #1830),account,low
+"hello team, requesting custom date range in reports. tried refreshing and still same (ref #1679)",technical,low
+quick question: requesting custom date range in reports. seeing this on chrome and edge (ref #1019),account,medium
+"unable to transfer account ownership to colleague [#1494], let me know what you need",feature_request,high
+support request: please add dark mode to the web portal (#1141) - let me know what you need,technical,medium
+"hi support, requesting custom date range in reports. happened again today (ref #1210)",technical,urgent
+need help - want to update registered email address (#1280) - blocking our workflow right now,billing,high
+"hi support, app crashes immediately after opening on mobile (#1427) - seeing this on chrome and edge",feature_request,medium
+heads up: authenticator app reset needed for my login. happened again today (ref #1832),account,medium
+"hello team, want to update registered email address (#1775) - let me know what you need",feature_request,urgent
+need help - requesting an itemized receipt for accounting. let me know what you need (ref #1841),account,low
+"hi support, allow exporting filtered table views to pdf (#1425) - let me know what you need",technical,low
+heads up: credit card payment failed at checkout. let me know what you need (ref #1616),feature_request,medium
+support request: team member invite link expired. blocking our workflow right now (ref #1320),billing,low
+support request: credit card payment failed at checkout. tried refreshing and still same (ref #1747),technical,low
+"syncing data takes too long and times out [#1666], tried refreshing and still same",feature_request,high
+heads up: wrong plan amount billed to my account (#1310) - happened again today,account,medium
+heads up: dashboard charts are not loading properly (#1327) - please check when convenient,billing,low
+"unable to transfer account ownership to colleague [#1248], seeing this on chrome and edge",technical,low
+"requesting custom date range in reports [#1345], let me know what you need",account,high
+"hi support, please add dark mode to the web portal. happened again today (ref #1273)",technical,urgent
+"hello team, want to update registered email address (#1289) - blocking our workflow right now",technical,urgent
+heads up: please add dark mode to the web portal. happened again today (ref #1066),account,urgent
+"hello team, permissions missing for workspace settings (#1531) - happened again today",account,low
+need help - file export gets stuck at 80 percent (#1847) - happened again today,account,low
+"hi support, app crashes immediately after opening on mobile (#1730) - happened again today",billing,medium
+support request: wrong plan amount billed to my account. happened again today (ref #1450),technical,low
+support request: api returning 500 error on webhook requests (#1187) - please check when convenient,feature_request,medium
+quick question: want to update registered email address (#1032) - tried refreshing and still same,feature_request,low
+"unable to transfer account ownership to colleague [#1375], happened again today",technical,medium
+"requesting an itemized receipt for accounting [#1682], please check when convenient",account,high
+need help - file export gets stuck at 80 percent (#1813) - blocking our workflow right now,billing,medium
+support request: looking to deactivate my user profile. let me know what you need (ref #1573),feature_request,low
+"hi support, wrong plan amount billed to my account. tried refreshing and still same (ref #1067)",billing,medium
+"session logs out unexpectedly every few minutes [#1184], tried refreshing and still same",feature_request,low
+need help - authenticator app reset needed for my login. let me know what you need (ref #1121),account,medium
+"hello team, dashboard charts are not loading properly. seeing this on chrome and edge (ref #1805)",billing,low
+heads up: file export gets stuck at 80 percent (#1537) - happened again today,technical,high
+"session logs out unexpectedly every few minutes [#1745], let me know what you need",account,low
+"need to add two factor authentication [#1495], let me know what you need",technical,medium
+"support for sso login on pro workspace [#1504], seeing this on chrome and edge",feature_request,medium
+support request: file export gets stuck at 80 percent. please check when convenient (ref #1590),technical,high
+need help - wrong plan amount billed to my account. tried refreshing and still same (ref #1569),billing,medium
+"app crashes immediately after opening on mobile [#1528], please check when convenient",billing,low
+need help - charged twice on my invoice this month. blocking our workflow right now (ref #1544),technical,high
+heads up: syncing data takes too long and times out (#1771) - happened again today,technical,high
+heads up: auto renewal charged after i cancelled. happened again today (ref #1214),feature_request,urgent
+"requesting custom date range in reports [#1604], let me know what you need",account,low
+"hi support, want to update registered email address (#1615) - tried refreshing and still same",account,medium
+heads up: requesting an itemized receipt for accounting (#1709) - tried refreshing and still same,technical,high
+"hi support, team member invite link expired (#1316) - happened again today",account,medium
+support request: authenticator app reset needed for my login (#1346) - blocking our workflow right now,account,low
+support request: requesting custom date range in reports (#1743) - tried refreshing and still same,account,medium
+support request: session logs out unexpectedly every few minutes (#1614) - seeing this on chrome and edge,technical,medium
+"need a refund for duplicate subscription payment [#1183], let me know what you need",billing,urgent
+"hi support, can we get slack notifications for alerts (#1543) - seeing this on chrome and edge",feature_request,medium
+support request: auto renewal charged after i cancelled (#1603) - please check when convenient,account,high
+heads up: permissions missing for workspace settings. please check when convenient (ref #1675),billing,low
+quick question: auto renewal charged after i cancelled. blocking our workflow right now (ref #1521),feature_request,high
+"requesting an itemized receipt for accounting [#1670], happened again today",feature_request,high
+"hello team, would love bulk csv import for tickets. happened again today (ref #1373)",feature_request,high
+"hello team, dashboard charts are not loading properly. seeing this on chrome and edge (ref #1726)",billing,medium
+"allow exporting filtered table views to pdf [#1074], seeing this on chrome and edge",account,low
+"team member invite link expired [#1162], seeing this on chrome and edge",billing,low
+heads up: need to add two factor authentication. let me know what you need (ref #1734),feature_request,medium
+"hello team, would love bulk csv import for tickets (#1379) - let me know what you need",account,high
+"hi support, authenticator app reset needed for my login (#1693) - tried refreshing and still same",technical,urgent
+heads up: app crashes immediately after opening on mobile (#1727) - let me know what you need,billing,medium
+"would love bulk csv import for tickets [#1885], seeing this on chrome and edge",feature_request,medium
+"allow exporting filtered table views to pdf [#1408], tried refreshing and still same",technical,medium
+"authenticator app reset needed for my login [#1158], please check when convenient",technical,low
+"api returning 500 error on webhook requests [#1358], blocking our workflow right now",feature_request,urgent
+"hello team, permissions missing for workspace settings (#1270) - seeing this on chrome and edge",account,low
+quick question: support for sso login on pro workspace. please check when convenient (ref #1152),billing,high
+support request: add keyboard shortcuts for faster navigation (#1088) - happened again today,billing,high
+support request: charged twice on my invoice this month (#1001) - blocking our workflow right now,feature_request,high
+"would love bulk csv import for tickets [#1518], tried refreshing and still same",account,medium
+support request: please add dark mode to the web portal. blocking our workflow right now (ref #1418),account,medium
+"requesting custom date range in reports [#1684], tried refreshing and still same",billing,low
+"permissions missing for workspace settings [#1498], happened again today",feature_request,high
+heads up: looking to deactivate my user profile. seeing this on chrome and edge (ref #1470),feature_request,medium
+"syncing data takes too long and times out [#1837], blocking our workflow right now",feature_request,medium
+"hi support, api returning 500 error on webhook requests. let me know what you need (ref #1758)",feature_request,high
+support request: cannot login even after resetting password. please check when convenient (ref #1002),billing,urgent
+"hello team, requesting custom date range in reports. tried refreshing and still same (ref #1219)",billing,low
+need help - api returning 500 error on webhook requests. happened again today (ref #1877),account,medium
+support request: api returning 500 error on webhook requests. please check when convenient (ref #1669),technical,high
+"want to update registered email address [#1112], seeing this on chrome and edge",billing,low
+support request: unable to transfer account ownership to colleague. seeing this on chrome and edge (ref #1256),technical,medium
+"team member invite link expired [#1304], seeing this on chrome and edge",account,urgent
+support request: requesting an itemized receipt for accounting. seeing this on chrome and edge (ref #1300),feature_request,urgent
+support request: requesting an itemized receipt for accounting. blocking our workflow right now (ref #1201),technical,high
+"hi support, looking to deactivate my user profile (#1836) - blocking our workflow right now",technical,high
+"hi support, unable to download tax invoice for last quarter (#1793) - happened again today",feature_request,high
+quick question: dashboard charts are not loading properly (#1728) - seeing this on chrome and edge,billing,high
+"charged twice on my invoice this month [#1725], blocking our workflow right now",billing,low
+quick question: allow exporting filtered table views to pdf. seeing this on chrome and edge (ref #1359),billing,medium
+support request: team member invite link expired (#1512) - please check when convenient,billing,low
+"hi support, would love bulk csv import for tickets (#1851) - blocking our workflow right now",billing,high
+quick question: allow exporting filtered table views to pdf (#1645) - seeing this on chrome and edge,billing,medium
+"hello team, requesting an itemized receipt for accounting (#1686) - blocking our workflow right now",billing,medium
+"hello team, syncing data takes too long and times out (#1701) - happened again today",account,high
+"cannot login even after resetting password [#1589], let me know what you need",technical,high
+"permissions missing for workspace settings [#1690], seeing this on chrome and edge",feature_request,high
+need help - syncing data takes too long and times out. tried refreshing and still same (ref #1023),feature_request,high
+"auto renewal charged after i cancelled [#1667], happened again today",account,medium
+quick question: syncing data takes too long and times out (#1549) - please check when convenient,feature_request,medium
+"hello team, authenticator app reset needed for my login. please check when convenient (ref #1287)",feature_request,medium
+"hello team, wrong plan amount billed to my account (#1144) - happened again today",technical,medium
+"permissions missing for workspace settings [#1809], please check when convenient",feature_request,low
+"hi support, can we get slack notifications for alerts. please check when convenient (ref #1608)",billing,low
+"hi support, team member invite link expired. let me know what you need (ref #1501)",technical,high
+"would love bulk csv import for tickets [#1006], let me know what you need",account,urgent
+support request: would love bulk csv import for tickets (#1239) - blocking our workflow right now,billing,low
+heads up: requesting custom date range in reports. please check when convenient (ref #1541),feature_request,low
+"dashboard charts are not loading properly [#1278], happened again today",technical,medium
+"requesting an itemized receipt for accounting [#1742], let me know what you need",billing,high
+"add keyboard shortcuts for faster navigation [#1168], blocking our workflow right now",billing,high
+"unable to download tax invoice for last quarter [#1660], seeing this on chrome and edge",feature_request,medium
+"please add dark mode to the web portal [#1392], happened again today",billing,low
+need help - unable to transfer account ownership to colleague (#1260) - happened again today,account,medium
+heads up: would love bulk csv import for tickets (#1696) - happened again today,billing,medium
+need help - session logs out unexpectedly every few minutes. let me know what you need (ref #1894),billing,medium
+quick question: permissions missing for workspace settings. let me know what you need (ref #1482),technical,low
+"need a refund for duplicate subscription payment [#1635], please check when convenient",technical,low
+support request: authenticator app reset needed for my login (#1376) - tried refreshing and still same,feature_request,low
+"hi support, add keyboard shortcuts for faster navigation (#1899) - seeing this on chrome and edge",billing,low
+heads up: unable to transfer account ownership to colleague. let me know what you need (ref #1173),feature_request,urgent
+heads up: unable to transfer account ownership to colleague. tried refreshing and still same (ref #1025),billing,low
+"support for sso login on pro workspace [#1165], tried refreshing and still same",billing,medium
+"can we get slack notifications for alerts [#1829], seeing this on chrome and edge",feature_request,medium
+"authenticator app reset needed for my login [#1012], let me know what you need",billing,high
+"unable to download tax invoice for last quarter [#1308], seeing this on chrome and edge",technical,high
+need help - requesting custom date range in reports (#1051) - seeing this on chrome and edge,account,high
+quick question: requesting custom date range in reports. tried refreshing and still same (ref #1378),billing,high
+quick question: please add dark mode to the web portal. seeing this on chrome and edge (ref #1325),feature_request,low
+need help - team member invite link expired (#1423) - let me know what you need,technical,low
+"hi support, dashboard charts are not loading properly (#1818) - please check when convenient",technical,high
+"authenticator app reset needed for my login [#1262], blocking our workflow right now",account,urgent
+heads up: app crashes immediately after opening on mobile. tried refreshing and still same (ref #1243),feature_request,low
+"allow exporting filtered table views to pdf [#1339], seeing this on chrome and edge",feature_request,high
+"authenticator app reset needed for my login [#1302], tried refreshing and still same",billing,low
+quick question: file export gets stuck at 80 percent. happened again today (ref #1559),billing,low
+"team member invite link expired [#1329], please check when convenient",billing,low
+heads up: would love bulk csv import for tickets (#1558) - happened again today,technical,high
+"hello team, charged twice on my invoice this month. seeing this on chrome and edge (ref #1200)",billing,low
+"hello team, can we get slack notifications for alerts. happened again today (ref #1026)",technical,low
+"hi support, support for sso login on pro workspace (#1892) - seeing this on chrome and edge",feature_request,low
+"cannot login even after resetting password [#1522], seeing this on chrome and edge",billing,high
+"auto renewal charged after i cancelled [#1838], please check when convenient",billing,medium
+"syncing data takes too long and times out [#1128], please check when convenient",technical,medium
+need help - team member invite link expired. let me know what you need (ref #1416),technical,urgent
+heads up: allow exporting filtered table views to pdf. happened again today (ref #1438),account,medium
+"hello team, need to add two factor authentication. tried refreshing and still same (ref #1466)",technical,medium
+"hi support, please add dark mode to the web portal. blocking our workflow right now (ref #1296)",account,urgent
+"charged twice on my invoice this month [#1870], let me know what you need",billing,low
+"requesting an itemized receipt for accounting [#1882], happened again today",account,high
+"hi support, file export gets stuck at 80 percent. blocking our workflow right now (ref #1084)",billing,medium
+"api returning 500 error on webhook requests [#1664], tried refreshing and still same",account,medium
+"allow exporting filtered table views to pdf [#1249], happened again today",technical,low
+"hello team, file export gets stuck at 80 percent (#1045) - please check when convenient",technical,urgent
+support request: auto renewal charged after i cancelled. tried refreshing and still same (ref #1368),billing,medium
+support request: add keyboard shortcuts for faster navigation (#1242) - happened again today,feature_request,low
+"hi support, wrong plan amount billed to my account. blocking our workflow right now (ref #1845)",billing,medium
+support request: session logs out unexpectedly every few minutes (#1344) - please check when convenient,feature_request,low
+"support for sso login on pro workspace [#1483], blocking our workflow right now",account,medium
+"requesting custom date range in reports [#1442], let me know what you need",account,urgent
+quick question: requesting custom date range in reports. happened again today (ref #1226),technical,medium
+"please add dark mode to the web portal [#1204], blocking our workflow right now",technical,high
+need help - team member invite link expired (#1802) - happened again today,feature_request,low
+"file export gets stuck at 80 percent [#1430], seeing this on chrome and edge",account,urgent
+need help - charged twice on my invoice this month. let me know what you need (ref #1850),feature_request,medium
+support request: requesting an itemized receipt for accounting (#1238) - seeing this on chrome and edge,technical,high
+"would love bulk csv import for tickets [#1054], happened again today",billing,high
+"hi support, credit card payment failed at checkout (#1896) - tried refreshing and still same",technical,low
+"hello team, would love bulk csv import for tickets. tried refreshing and still same (ref #1330)",technical,low
+quick question: session logs out unexpectedly every few minutes (#1610) - please check when convenient,billing,medium
+need help - team member invite link expired. seeing this on chrome and edge (ref #1587),feature_request,medium
+"unable to transfer account ownership to colleague [#1530], seeing this on chrome and edge",technical,urgent
+"dashboard charts are not loading properly [#1770], let me know what you need",account,high
+"dashboard charts are not loading properly [#1458], tried refreshing and still same",technical,medium
+heads up: allow exporting filtered table views to pdf (#1265) - blocking our workflow right now,technical,urgent
+heads up: unable to download tax invoice for last quarter (#1353) - seeing this on chrome and edge,technical,medium
+"hi support, wrong plan amount billed to my account (#1779) - let me know what you need",account,low
+"allow exporting filtered table views to pdf [#1526], blocking our workflow right now",technical,high
+"please add dark mode to the web portal [#1216], please check when convenient",account,low
+quick question: need to add two factor authentication (#1069) - tried refreshing and still same,feature_request,high
+quick question: unable to transfer account ownership to colleague (#1433) - seeing this on chrome and edge,feature_request,high
+quick question: app crashes immediately after opening on mobile. blocking our workflow right now (ref #1407),account,low
+"dashboard charts are not loading properly [#1301], happened again today",account,medium
+"hello team, session logs out unexpectedly every few minutes. tried refreshing and still same (ref #1444)",technical,medium
+quick question: need to add two factor authentication (#1859) - let me know what you need,feature_request,high
+support request: need to add two factor authentication (#1828) - let me know what you need,billing,medium
+"unable to download tax invoice for last quarter [#1332], please check when convenient",account,urgent
+"hello team, session logs out unexpectedly every few minutes (#1089) - tried refreshing and still same",account,medium
+quick question: can we get slack notifications for alerts. let me know what you need (ref #1225),feature_request,medium
+"unable to download tax invoice for last quarter [#1767], blocking our workflow right now",technical,medium
+heads up: auto renewal charged after i cancelled. blocking our workflow right now (ref #1075),billing,low
+need help - would love bulk csv import for tickets (#1491) - seeing this on chrome and edge,feature_request,high
+"permissions missing for workspace settings [#1251], seeing this on chrome and edge",technical,low
+need help - support for sso login on pro workspace (#1595) - please check when convenient,account,low
+need help - api returning 500 error on webhook requests (#1370) - happened again today,feature_request,high
+"hello team, need a refund for duplicate subscription payment (#1784) - let me know what you need",technical,high
+"hi support, cannot login even after resetting password (#1371) - blocking our workflow right now",billing,high
+"hello team, credit card payment failed at checkout (#1844) - tried refreshing and still same",feature_request,low
+quick question: want to update registered email address (#1312) - let me know what you need,feature_request,high
+"syncing data takes too long and times out [#1487], let me know what you need",billing,high
+need help - need a refund for duplicate subscription payment. tried refreshing and still same (ref #1625),feature_request,high
+"hi support, requesting an itemized receipt for accounting. happened again today (ref #1574)",account,high
+"hello team, wrong plan amount billed to my account (#1163) - please check when convenient",account,high
+"can we get slack notifications for alerts [#1160], tried refreshing and still same",feature_request,urgent
+heads up: need to add two factor authentication. happened again today (ref #1612),feature_request,low
+need help - api returning 500 error on webhook requests. please check when convenient (ref #1125),account,low
+"team member invite link expired [#1415], please check when convenient",account,low
+heads up: can we get slack notifications for alerts (#1471) - please check when convenient,account,medium
+"team member invite link expired [#1008], happened again today",billing,urgent
+quick question: allow exporting filtered table views to pdf. happened again today (ref #1254),billing,low
+"unable to download tax invoice for last quarter [#1100], happened again today",feature_request,low
+need help - add keyboard shortcuts for faster navigation. seeing this on chrome and edge (ref #1334),account,urgent
+"can we get slack notifications for alerts [#1547], tried refreshing and still same",billing,low
+"hi support, unable to download tax invoice for last quarter. blocking our workflow right now (ref #1333)",technical,low
+support request: file export gets stuck at 80 percent (#1513) - seeing this on chrome and edge,account,high
+"can we get slack notifications for alerts [#1129], tried refreshing and still same",billing,low
+support request: charged twice on my invoice this month (#1137) - tried refreshing and still same,billing,high
+quick question: permissions missing for workspace settings. please check when convenient (ref #1010),technical,medium
+"hi support, can we get slack notifications for alerts (#1473) - tried refreshing and still same",billing,high
+need help - syncing data takes too long and times out. tried refreshing and still same (ref #1357),account,low
+"hello team, charged twice on my invoice this month. happened again today (ref #1321)",billing,high
+quick question: cannot login even after resetting password. happened again today (ref #1035),account,medium
+"support for sso login on pro workspace [#1271], seeing this on chrome and edge",feature_request,urgent
+support request: add keyboard shortcuts for faster navigation. tried refreshing and still same (ref #1863),feature_request,urgent
+"looking to deactivate my user profile [#1456], seeing this on chrome and edge",billing,high
+quick question: wrong plan amount billed to my account. please check when convenient (ref #1398),feature_request,medium
+support request: add keyboard shortcuts for faster navigation (#1792) - let me know what you need,account,high
+"requesting an itemized receipt for accounting [#1387], seeing this on chrome and edge",billing,medium
+support request: unable to transfer account ownership to colleague. seeing this on chrome and edge (ref #1496),feature_request,urgent
+quick question: credit card payment failed at checkout (#1037) - happened again today,feature_request,low
+quick question: please add dark mode to the web portal (#1820) - let me know what you need,feature_request,urgent
+"looking to deactivate my user profile [#1786], let me know what you need",technical,medium
+"hello team, need a refund for duplicate subscription payment (#1555) - please check when convenient",technical,medium
+support request: charged twice on my invoice this month. tried refreshing and still same (ref #1554),billing,low
+"dashboard charts are not loading properly [#1586], happened again today",billing,low
+"requesting custom date range in reports [#1581], seeing this on chrome and edge",account,low
+need help - requesting custom date range in reports (#1319) - blocking our workflow right now,account,medium
+support request: add keyboard shortcuts for faster navigation. seeing this on chrome and edge (ref #1746),technical,medium
+need help - api returning 500 error on webhook requests. please check when convenient (ref #1396),account,urgent
+support request: syncing data takes too long and times out (#1282) - let me know what you need,feature_request,high
+quick question: requesting custom date range in reports. happened again today (ref #1123),technical,low
+"hello team, api returning 500 error on webhook requests (#1194) - please check when convenient",billing,medium
+"unable to download tax invoice for last quarter [#1705], seeing this on chrome and edge",feature_request,low
+need help - can we get slack notifications for alerts (#1731) - blocking our workflow right now,billing,medium
+"allow exporting filtered table views to pdf [#1207], please check when convenient",account,low
+quick question: charged twice on my invoice this month. tried refreshing and still same (ref #1439),feature_request,low
+"hi support, allow exporting filtered table views to pdf (#1540) - tried refreshing and still same",account,low
+"need to add two factor authentication [#1237], please check when convenient",account,high
+"hi support, can we get slack notifications for alerts (#1384) - tried refreshing and still same",billing,medium
+"hello team, unable to download tax invoice for last quarter (#1715) - seeing this on chrome and edge",technical,medium
+"hi support, would love bulk csv import for tickets. tried refreshing and still same (ref #1055)",account,urgent
+"can we get slack notifications for alerts [#1203], let me know what you need",billing,high
+need help - need a refund for duplicate subscription payment. tried refreshing and still same (ref #1130),technical,high
+"allow exporting filtered table views to pdf [#1157], let me know what you need",account,high
+"credit card payment failed at checkout [#1848], happened again today",technical,urgent
+support request: session logs out unexpectedly every few minutes (#1611) - tried refreshing and still same,account,low
+"support for sso login on pro workspace [#1199], let me know what you need",billing,low
+need help - session logs out unexpectedly every few minutes (#1740) - please check when convenient,technical,high
+"hi support, looking to deactivate my user profile (#1457) - seeing this on chrome and edge",billing,high
+"charged twice on my invoice this month [#1623], blocking our workflow right now",feature_request,high
+support request: wrong plan amount billed to my account (#1186) - please check when convenient,technical,medium
+heads up: session logs out unexpectedly every few minutes (#1567) - tried refreshing and still same,technical,low
+"want to update registered email address [#1098], let me know what you need",feature_request,urgent
+"permissions missing for workspace settings [#1156], tried refreshing and still same",feature_request,medium
+need help - requesting custom date range in reports. please check when convenient (ref #1704),account,high
+"requesting an itemized receipt for accounting [#1810], let me know what you need",account,medium
+"hello team, would love bulk csv import for tickets (#1061) - blocking our workflow right now",account,low
+quick question: permissions missing for workspace settings (#1103) - seeing this on chrome and edge,technical,urgent
+quick question: charged twice on my invoice this month (#1741) - happened again today,technical,medium
+"hi support, add keyboard shortcuts for faster navigation (#1011) - tried refreshing and still same",billing,urgent
+"credit card payment failed at checkout [#1437], let me know what you need",feature_request,urgent
+"hello team, syncing data takes too long and times out. blocking our workflow right now (ref #1602)",feature_request,urgent
+"requesting an itemized receipt for accounting [#1360], seeing this on chrome and edge",feature_request,medium
+need help - app crashes immediately after opening on mobile (#1866) - happened again today,billing,medium
+quick question: need a refund for duplicate subscription payment (#1073) - blocking our workflow right now,technical,medium
+"requesting custom date range in reports [#1323], tried refreshing and still same",billing,high
+need help - app crashes immediately after opening on mobile. blocking our workflow right now (ref #1247),account,medium
+"cannot login even after resetting password [#1388], blocking our workflow right now",feature_request,urgent
+"wrong plan amount billed to my account [#1545], please check when convenient",account,low
+quick question: unable to transfer account ownership to colleague (#1460) - tried refreshing and still same,account,low
+support request: requesting custom date range in reports (#1115) - let me know what you need,feature_request,low
+"charged twice on my invoice this month [#1453], let me know what you need",billing,medium
+"looking to deactivate my user profile [#1533], let me know what you need",account,high
+quick question: need a refund for duplicate subscription payment (#1076) - please check when convenient,technical,urgent
+heads up: want to update registered email address (#1536) - please check when convenient,account,high
+quick question: charged twice on my invoice this month (#1662) - seeing this on chrome and edge,feature_request,high
+heads up: session logs out unexpectedly every few minutes (#1888) - let me know what you need,technical,high
+"syncing data takes too long and times out [#1803], tried refreshing and still same",account,medium
+"permissions missing for workspace settings [#1481], happened again today",billing,medium
+support request: requesting custom date range in reports (#1229) - seeing this on chrome and edge,technical,low
+quick question: permissions missing for workspace settings (#1477) - happened again today,technical,medium
+"hi support, api returning 500 error on webhook requests. let me know what you need (ref #1363)",billing,low
+"hi support, wrong plan amount billed to my account (#1607) - happened again today",feature_request,medium
+need help - file export gets stuck at 80 percent (#1110) - seeing this on chrome and edge,account,medium
+need help - credit card payment failed at checkout. please check when convenient (ref #1258),technical,low
+"unable to transfer account ownership to colleague [#1263], please check when convenient",account,high
+heads up: file export gets stuck at 80 percent. happened again today (ref #1629),billing,medium
+support request: wrong plan amount billed to my account (#1356) - happened again today,technical,low
+support request: need to add two factor authentication (#1652) - let me know what you need,feature_request,high
+quick question: unable to transfer account ownership to colleague. tried refreshing and still same (ref #1099),feature_request,medium
+"requesting an itemized receipt for accounting [#1007], seeing this on chrome and edge",billing,medium
+"hi support, auto renewal charged after i cancelled (#1605) - seeing this on chrome and edge",technical,high
+support request: requesting an itemized receipt for accounting. please check when convenient (ref #1707),account,high
+quick question: need a refund for duplicate subscription payment (#1789) - happened again today,account,high
+heads up: add keyboard shortcuts for faster navigation (#1071) - please check when convenient,feature_request,low
+"hi support, need a refund for duplicate subscription payment (#1288) - blocking our workflow right now",billing,low
+"file export gets stuck at 80 percent [#1227], happened again today",feature_request,medium
+quick question: support for sso login on pro workspace (#1520) - seeing this on chrome and edge,technical,medium
+"team member invite link expired [#1764], let me know what you need",billing,medium
+"need to add two factor authentication [#1448], let me know what you need",feature_request,urgent
+support request: would love bulk csv import for tickets (#1489) - happened again today,account,high
+quick question: can we get slack notifications for alerts (#1400) - seeing this on chrome and edge,account,high
+"can we get slack notifications for alerts [#1190], happened again today",feature_request,urgent
+"requesting an itemized receipt for accounting [#1409], happened again today",feature_request,medium
+need help - team member invite link expired. seeing this on chrome and edge (ref #1517),account,urgent
+"support for sso login on pro workspace [#1245], tried refreshing and still same",technical,medium
+"charged twice on my invoice this month [#1797], seeing this on chrome and edge",technical,medium
+heads up: file export gets stuck at 80 percent. happened again today (ref #1643),billing,low
+"hi support, requesting custom date range in reports. happened again today (ref #1776)",billing,urgent
+"please add dark mode to the web portal [#1799], let me know what you need",feature_request,medium
+"need a refund for duplicate subscription payment [#1557], please check when convenient",account,medium
+need help - permissions missing for workspace settings (#1354) - let me know what you need,technical,high
+need help - looking to deactivate my user profile. tried refreshing and still same (ref #1109),billing,urgent
+need help - wrong plan amount billed to my account. let me know what you need (ref #1535),feature_request,high
+"permissions missing for workspace settings [#1211], seeing this on chrome and edge",account,high
+quick question: syncing data takes too long and times out. let me know what you need (ref #1449),feature_request,medium
+quick question: need a refund for duplicate subscription payment (#1212) - let me know what you need,technical,high
+support request: wrong plan amount billed to my account (#1572) - happened again today,account,low
+support request: wrong plan amount billed to my account. seeing this on chrome and edge (ref #1762),feature_request,low
+quick question: unable to download tax invoice for last quarter. tried refreshing and still same (ref #1015),account,medium
+"requesting an itemized receipt for accounting [#1021], tried refreshing and still same",feature_request,medium
+"hi support, file export gets stuck at 80 percent. please check when convenient (ref #1038)",account,low
+support request: can we get slack notifications for alerts (#1419) - please check when convenient,billing,medium
+"syncing data takes too long and times out [#1854], please check when convenient",billing,medium
+heads up: unable to download tax invoice for last quarter. let me know what you need (ref #1136),account,urgent
+"authenticator app reset needed for my login [#1871], let me know what you need",account,low
+"hello team, wrong plan amount billed to my account. seeing this on chrome and edge (ref #1005)",technical,low
+quick question: allow exporting filtered table views to pdf (#1653) - tried refreshing and still same,feature_request,high
+"hello team, need a refund for duplicate subscription payment. let me know what you need (ref #1004)",account,low
+quick question: syncing data takes too long and times out. tried refreshing and still same (ref #1479),feature_request,high
+"hello team, support for sso login on pro workspace (#1405) - happened again today",billing,medium
+quick question: need to add two factor authentication. please check when convenient (ref #1716),technical,medium
+quick question: api returning 500 error on webhook requests (#1077) - let me know what you need,technical,low
+quick question: credit card payment failed at checkout. happened again today (ref #1633),account,low
+"credit card payment failed at checkout [#1855], tried refreshing and still same",feature_request,medium
+"hi support, wrong plan amount billed to my account. happened again today (ref #1236)",account,high
+heads up: unable to download tax invoice for last quarter (#1749) - let me know what you need,billing,medium
+support request: unable to transfer account ownership to colleague (#1017) - seeing this on chrome and edge,technical,low
+"need a refund for duplicate subscription payment [#1127], happened again today",technical,medium
+"hi support, authenticator app reset needed for my login (#1886) - let me know what you need",feature_request,low
+quick question: need a refund for duplicate subscription payment (#1834) - blocking our workflow right now,account,high
+"authenticator app reset needed for my login [#1429], seeing this on chrome and edge",feature_request,low
+"hi support, dashboard charts are not loading properly (#1193) - let me know what you need",billing,low
+quick question: syncing data takes too long and times out. tried refreshing and still same (ref #1090),account,medium
+"allow exporting filtered table views to pdf [#1648], please check when convenient",account,high
+heads up: credit card payment failed at checkout. seeing this on chrome and edge (ref #1111),feature_request,high
+heads up: add keyboard shortcuts for faster navigation (#1876) - tried refreshing and still same,technical,low
+"authenticator app reset needed for my login [#1636], tried refreshing and still same",account,urgent
+support request: charged twice on my invoice this month (#1056) - let me know what you need,account,low
+"can we get slack notifications for alerts [#1632], blocking our workflow right now",billing,high
+quick question: need a refund for duplicate subscription payment (#1441) - seeing this on chrome and edge,account,medium
+heads up: need to add two factor authentication (#1687) - blocking our workflow right now,billing,high
+quick question: file export gets stuck at 80 percent (#1469) - please check when convenient,technical,high
+"hello team, syncing data takes too long and times out (#1663) - let me know what you need",feature_request,medium
+"need to add two factor authentication [#1139], blocking our workflow right now",billing,low
+"hello team, charged twice on my invoice this month. tried refreshing and still same (ref #1393)",feature_request,high
+"hello team, support for sso login on pro workspace. please check when convenient (ref #1149)",technical,medium
+need help - would love bulk csv import for tickets. seeing this on chrome and edge (ref #1532),technical,high
+"authenticator app reset needed for my login [#1600], blocking our workflow right now",feature_request,medium
+"hi support, add keyboard shortcuts for faster navigation (#1083) - please check when convenient",technical,low
+"hello team, can we get slack notifications for alerts (#1553) - blocking our workflow right now",account,high
+need help - permissions missing for workspace settings (#1619) - tried refreshing and still same,technical,high
+"hi support, authenticator app reset needed for my login (#1401) - blocking our workflow right now",feature_request,medium
+"app crashes immediately after opening on mobile [#1748], please check when convenient",technical,medium
+quick question: requesting an itemized receipt for accounting (#1283) - happened again today,feature_request,medium
+support request: unable to transfer account ownership to colleague (#1342) - happened again today,billing,low
+"file export gets stuck at 80 percent [#1331], seeing this on chrome and edge",billing,high
+"hi support, please add dark mode to the web portal. tried refreshing and still same (ref #1394)",technical,low
+need help - credit card payment failed at checkout. blocking our workflow right now (ref #1303),account,medium
+quick question: credit card payment failed at checkout (#1208) - blocking our workflow right now,feature_request,medium
+support request: requesting an itemized receipt for accounting. seeing this on chrome and edge (ref #1835),billing,medium
+"hello team, syncing data takes too long and times out (#1508) - please check when convenient",account,low
+"hi support, unable to download tax invoice for last quarter. happened again today (ref #1772)",billing,medium
+support request: cannot login even after resetting password. let me know what you need (ref #1451),account,urgent
+need help - add keyboard shortcuts for faster navigation. let me know what you need (ref #1649),technical,medium
+"hi support, requesting custom date range in reports (#1668) - seeing this on chrome and edge",account,low
+"hi support, support for sso login on pro workspace. blocking our workflow right now (ref #1234)",billing,urgent
+"can we get slack notifications for alerts [#1277], seeing this on chrome and edge",technical,medium
+"requesting custom date range in reports [#1588], seeing this on chrome and edge",account,low
+"can we get slack notifications for alerts [#1235], seeing this on chrome and edge",feature_request,medium
+"please add dark mode to the web portal [#1804], blocking our workflow right now",feature_request,high
+"session logs out unexpectedly every few minutes [#1118], let me know what you need",feature_request,low
+"charged twice on my invoice this month [#1788], seeing this on chrome and edge",technical,medium
+"hello team, session logs out unexpectedly every few minutes. seeing this on chrome and edge (ref #1534)",billing,low
+"hi support, want to update registered email address (#1097) - blocking our workflow right now",billing,high
+"add keyboard shortcuts for faster navigation [#1523], please check when convenient",feature_request,urgent
+"need to add two factor authentication [#1126], blocking our workflow right now",feature_request,high
+support request: requesting an itemized receipt for accounting. let me know what you need (ref #1872),account,urgent
+heads up: allow exporting filtered table views to pdf. please check when convenient (ref #1209),account,medium
+"charged twice on my invoice this month [#1874], please check when convenient",technical,medium
+quick question: syncing data takes too long and times out. tried refreshing and still same (ref #1042),account,medium
+support request: add keyboard shortcuts for faster navigation (#1275) - seeing this on chrome and edge,billing,medium
+quick question: session logs out unexpectedly every few minutes (#1014) - please check when convenient,account,high
+quick question: authenticator app reset needed for my login (#1624) - please check when convenient,technical,low
+"wrong plan amount billed to my account [#1768], please check when convenient",billing,high
+need help - requesting custom date range in reports (#1179) - blocking our workflow right now,billing,urgent
+need help - please add dark mode to the web portal (#1873) - happened again today,feature_request,low
+need help - need a refund for duplicate subscription payment. seeing this on chrome and edge (ref #1737),technical,low
+need help - would love bulk csv import for tickets (#1049) - tried refreshing and still same,technical,low
+heads up: dashboard charts are not loading properly (#1244) - happened again today,feature_request,medium
+"hi support, authenticator app reset needed for my login (#1086) - blocking our workflow right now",feature_request,low
+"dashboard charts are not loading properly [#1514], please check when convenient",feature_request,high
+"credit card payment failed at checkout [#1132], tried refreshing and still same",feature_request,medium
+heads up: authenticator app reset needed for my login. tried refreshing and still same (ref #1124),account,medium
+need help - want to update registered email address (#1337) - please check when convenient,technical,medium
+"want to update registered email address [#1380], tried refreshing and still same",feature_request,high
+heads up: add keyboard shortcuts for faster navigation (#1299) - tried refreshing and still same,billing,medium
+support request: credit card payment failed at checkout. tried refreshing and still same (ref #1228),billing,urgent
+"hi support, please add dark mode to the web portal. let me know what you need (ref #1596)",billing,low
+support request: auto renewal charged after i cancelled (#1306) - blocking our workflow right now,technical,high
+quick question: auto renewal charged after i cancelled. let me know what you need (ref #1279),account,medium
+"requesting an itemized receipt for accounting [#1151], please check when convenient",technical,low
+heads up: api returning 500 error on webhook requests (#1447) - blocking our workflow right now,account,medium
+need help - session logs out unexpectedly every few minutes (#1665) - seeing this on chrome and edge,account,low
+support request: add keyboard shortcuts for faster navigation. tried refreshing and still same (ref #1688),technical,high
+quick question: permissions missing for workspace settings. please check when convenient (ref #1597),feature_request,medium
+quick question: cannot login even after resetting password. tried refreshing and still same (ref #1681),billing,medium
+need help - add keyboard shortcuts for faster navigation. tried refreshing and still same (ref #1440),billing,low
+"session logs out unexpectedly every few minutes [#1823], let me know what you need",technical,high
+"api returning 500 error on webhook requests [#1692], tried refreshing and still same",feature_request,high
+heads up: cannot login even after resetting password. blocking our workflow right now (ref #1505),billing,urgent
+"team member invite link expired [#1169], tried refreshing and still same",account,medium
+need help - cannot login even after resetting password (#1842) - please check when convenient,technical,high
+"hello team, unable to download tax invoice for last quarter. blocking our workflow right now (ref #1833)",feature_request,low
+heads up: need to add two factor authentication. tried refreshing and still same (ref #1336),billing,urgent
+quick question: api returning 500 error on webhook requests. let me know what you need (ref #1638),billing,medium
+"hi support, support for sso login on pro workspace. tried refreshing and still same (ref #1846)",technical,medium
+quick question: would love bulk csv import for tickets (#1801) - happened again today,feature_request,urgent
+support request: authenticator app reset needed for my login. let me know what you need (ref #1695),billing,medium
+heads up: requesting custom date range in reports. let me know what you need (ref #1352),account,low
+"permissions missing for workspace settings [#1218], blocking our workflow right now",technical,medium
+need help - please add dark mode to the web portal. blocking our workflow right now (ref #1134),feature_request,high
+"support for sso login on pro workspace [#1708], seeing this on chrome and edge",feature_request,low
+quick question: session logs out unexpectedly every few minutes. let me know what you need (ref #1195),feature_request,urgent
+"hi support, api returning 500 error on webhook requests (#1744) - blocking our workflow right now",billing,urgent
+"hello team, file export gets stuck at 80 percent. let me know what you need (ref #1721)",account,medium
+quick question: api returning 500 error on webhook requests. seeing this on chrome and edge (ref #1364),technical,low
+"please add dark mode to the web portal [#1350], blocking our workflow right now",billing,high
+quick question: team member invite link expired. blocking our workflow right now (ref #1580),billing,urgent
+"hi support, wrong plan amount billed to my account (#1065) - seeing this on chrome and edge",billing,high
+need help - need a refund for duplicate subscription payment (#1114) - let me know what you need,account,low
+quick question: need to add two factor authentication (#1647) - seeing this on chrome and edge,account,low
+heads up: requesting custom date range in reports. happened again today (ref #1164),account,medium
+"requesting an itemized receipt for accounting [#1252], tried refreshing and still same",feature_request,medium
+support request: file export gets stuck at 80 percent. seeing this on chrome and edge (ref #1488),account,high
+need help - can we get slack notifications for alerts. seeing this on chrome and edge (ref #1637),feature_request,high
+"hello team, session logs out unexpectedly every few minutes (#1285) - blocking our workflow right now",technical,medium
+heads up: requesting custom date range in reports. happened again today (ref #1678),feature_request,medium
+"hello team, team member invite link expired. blocking our workflow right now (ref #1895)",technical,low
+quick question: need to add two factor authentication. happened again today (ref #1753),technical,low
+need help - unable to download tax invoice for last quarter. seeing this on chrome and edge (ref #1189),billing,urgent
+"hello team, team member invite link expired. please check when convenient (ref #1170)",billing,low
+support request: would love bulk csv import for tickets. let me know what you need (ref #1577),billing,low
+"hi support, requesting custom date range in reports. let me know what you need (ref #1181)",account,low
+support request: can we get slack notifications for alerts. seeing this on chrome and edge (ref #1267),account,high
+need help - syncing data takes too long and times out. please check when convenient (ref #1432),feature_request,medium
+quick question: support for sso login on pro workspace (#1542) - seeing this on chrome and edge,technical,low
+"hi support, wrong plan amount billed to my account. blocking our workflow right now (ref #1689)",account,medium
+"hi support, requesting an itemized receipt for accounting (#1117) - tried refreshing and still same",account,medium
+"syncing data takes too long and times out [#1826], seeing this on chrome and edge",billing,high
+quick question: support for sso login on pro workspace (#1146) - blocking our workflow right now,account,medium
+"charged twice on my invoice this month [#1009], please check when convenient",technical,low
+"can we get slack notifications for alerts [#1095], please check when convenient",account,high
+"need a refund for duplicate subscription payment [#1700], please check when convenient",technical,low
+quick question: please add dark mode to the web portal. seeing this on chrome and edge (ref #1852),technical,medium
+"wrong plan amount billed to my account [#1314], seeing this on chrome and edge",technical,urgent
+heads up: session logs out unexpectedly every few minutes. blocking our workflow right now (ref #1261),technical,high
+support request: file export gets stuck at 80 percent (#1018) - happened again today,feature_request,urgent
+need help - session logs out unexpectedly every few minutes (#1383) - please check when convenient,technical,medium
+"unable to download tax invoice for last quarter [#1606], seeing this on chrome and edge",account,medium
+"credit card payment failed at checkout [#1503], please check when convenient",account,medium

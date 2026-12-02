@@ -1,0 +1,114 @@
+text,category,priority
+"hi support, dashboard charts are not loading properly. seeing this on chrome and edge (ref #1691)",billing,urgent
+need help - api returning 500 error on webhook requests. please check when convenient (ref #1102),billing,high
+"charged twice on my invoice this month [#1166], happened again today",technical,medium
+heads up: permissions missing for workspace settings (#1609) - seeing this on chrome and edge,technical,low
+quick question: authenticator app reset needed for my login. blocking our workflow right now (ref #1711),account,high
+"would love bulk csv import for tickets [#1472], seeing this on chrome and edge",feature_request,low
+"dashboard charts are not loading properly [#1575], blocking our workflow right now",feature_request,medium
+"hi support, requesting an itemized receipt for accounting (#1445) - let me know what you need",billing,low
+"want to update registered email address [#1063], let me know what you need",technical,high
+"hello team, team member invite link expired. seeing this on chrome and edge (ref #1068)",feature_request,medium
+"hi support, looking to deactivate my user profile. please check when convenient (ref #1657)",feature_request,urgent
+"credit card payment failed at checkout [#1309], blocking our workflow right now",technical,urgent
+"session logs out unexpectedly every few minutes [#1697], let me know what you need",technical,high
+heads up: authenticator app reset needed for my login (#1452) - please check when convenient,feature_request,urgent
+quick question: please add dark mode to the web portal (#1406) - happened again today,technical,medium
+"support for sso login on pro workspace [#1294], please check when convenient",billing,urgent
+support request: api returning 500 error on webhook requests (#1732) - please check when convenient,account,high
+need help - requesting custom date range in reports (#1116) - happened again today,account,low
+need help - unable to transfer account ownership to colleague. blocking our workflow right now (ref #1197),billing,high
+need help - unable to download tax invoice for last quarter. please check when convenient (ref #1399),feature_request,urgent
+"session logs out unexpectedly every few minutes [#1869], blocking our workflow right now",account,low
+heads up: credit card payment failed at checkout. let me know what you need (ref #1584),billing,low
+need help - dashboard charts are not loading properly. blocking our workflow right now (ref #1274),billing,urgent
+"permissions missing for workspace settings [#1268], seeing this on chrome and edge",technical,low
+"authenticator app reset needed for my login [#1081], seeing this on chrome and edge",billing,medium
+heads up: wrong plan amount billed to my account (#1796) - blocking our workflow right now,billing,medium
+"charged twice on my invoice this month [#1621], happened again today",feature_request,low
+"hi support, add keyboard shortcuts for faster navigation. blocking our workflow right now (ref #1650)",technical,high
+quick question: requesting custom date range in reports (#1467) - tried refreshing and still same,technical,high
+"looking to deactivate my user profile [#1426], seeing this on chrome and edge",feature_request,high
+support request: looking to deactivate my user profile (#1213) - tried refreshing and still same,feature_request,high
+"hello team, unable to download tax invoice for last quarter (#1592) - seeing this on chrome and edge",technical,urgent
+heads up: allow exporting filtered table views to pdf. blocking our workflow right now (ref #1565),technical,medium
+need help - need a refund for duplicate subscription payment. blocking our workflow right now (ref #1752),account,low
+"hello team, api returning 500 error on webhook requests (#1091) - seeing this on chrome and edge",feature_request,medium
+"dashboard charts are not loading properly [#1059], tried refreshing and still same",account,low
+"dashboard charts are not loading properly [#1462], blocking our workflow right now",account,low
+"hello team, please add dark mode to the web portal. let me know what you need (ref #1230)",account,low
+"hi support, syncing data takes too long and times out. seeing this on chrome and edge (ref #1257)",technical,medium
+"hi support, need to add two factor authentication. let me know what you need (ref #1506)",account,high
+heads up: cannot login even after resetting password (#1188) - please check when convenient,account,medium
+"please add dark mode to the web portal [#1626], please check when convenient",billing,high
+"hi support, support for sso login on pro workspace. tried refreshing and still same (ref #1276)",account,high
+"wrong plan amount billed to my account [#1627], blocking our workflow right now",account,low
+support request: file export gets stuck at 80 percent. let me know what you need (ref #1391),technical,low
+"hello team, support for sso login on pro workspace (#1135) - tried refreshing and still same",feature_request,low
+"hello team, auto renewal charged after i cancelled (#1593) - please check when convenient",technical,high
+"hello team, auto renewal charged after i cancelled. tried refreshing and still same (ref #1217)",feature_request,low
+"would love bulk csv import for tickets [#1138], blocking our workflow right now",feature_request,medium
+"hello team, api returning 500 error on webhook requests. please check when convenient (ref #1340)",account,urgent
+heads up: unable to download tax invoice for last quarter (#1468) - tried refreshing and still same,billing,low
+quick question: please add dark mode to the web portal (#1266) - let me know what you need,technical,low
+quick question: need to add two factor authentication (#1016) - blocking our workflow right now,billing,low
+"charged twice on my invoice this month [#1052], seeing this on chrome and edge",account,low
+heads up: need to add two factor authentication (#1397) - tried refreshing and still same,feature_request,medium
+"want to update registered email address [#1411], tried refreshing and still same",billing,low
+need help - please add dark mode to the web portal (#1414) - let me know what you need,technical,high
+support request: syncing data takes too long and times out. tried refreshing and still same (ref #1563),account,medium
+quick question: app crashes immediately after opening on mobile (#1798) - please check when convenient,feature_request,high
+"api returning 500 error on webhook requests [#1676], happened again today",billing,low
+"hi support, can we get slack notifications for alerts (#1335) - tried refreshing and still same",technical,medium
+need help - add keyboard shortcuts for faster navigation (#1552) - happened again today,account,high
+need help - authenticator app reset needed for my login (#1642) - blocking our workflow right now,account,medium
+"permissions missing for workspace settings [#1349], blocking our workflow right now",technical,medium
+heads up: permissions missing for workspace settings (#1041) - tried refreshing and still same,billing,medium
+quick question: authenticator app reset needed for my login. tried refreshing and still same (ref #1782),technical,urgent
+support request: can we get slack notifications for alerts. seeing this on chrome and edge (ref #1795),feature_request,medium
+"file export gets stuck at 80 percent [#1072], happened again today",feature_request,medium
+"hello team, want to update registered email address (#1174) - blocking our workflow right now",feature_request,medium
+"unable to transfer account ownership to colleague [#1754], please check when convenient",feature_request,high
+heads up: allow exporting filtered table views to pdf (#1464) - tried refreshing and still same,technical,medium
+"hello team, cannot login even after resetting password (#1889) - please check when convenient",account,medium
+need help - requesting an itemized receipt for accounting. please check when convenient (ref #1281),account,medium
+need help - can we get slack notifications for alerts. blocking our workflow right now (ref #1500),feature_request,low
+heads up: auto renewal charged after i cancelled (#1395) - let me know what you need,billing,high
+"credit card payment failed at checkout [#1108], happened again today",billing,high
+"unable to download tax invoice for last quarter [#1757], happened again today",feature_request,high
+"api returning 500 error on webhook requests [#1328], happened again today",feature_request,high
+"hello team, wrong plan amount billed to my account. blocking our workflow right now (ref #1047)",billing,medium
+quick question: can we get slack notifications for alerts. seeing this on chrome and edge (ref #1362),feature_request,urgent
+support request: dashboard charts are not loading properly. please check when convenient (ref #1719),account,medium
+heads up: please add dark mode to the web portal (#1620) - blocking our workflow right now,billing,low
+"hi support, team member invite link expired. blocking our workflow right now (ref #1717)",account,high
+"unable to download tax invoice for last quarter [#1756], let me know what you need",billing,medium
+"hello team, please add dark mode to the web portal (#1724) - tried refreshing and still same",technical,low
+need help - requesting an itemized receipt for accounting. blocking our workflow right now (ref #1246),billing,low
+quick question: allow exporting filtered table views to pdf (#1080) - please check when convenient,account,medium
+"wrong plan amount billed to my account [#1738], blocking our workflow right now",billing,medium
+quick question: dashboard charts are not loading properly (#1562) - blocking our workflow right now,technical,low
+"add keyboard shortcuts for faster navigation [#1634], happened again today",billing,high
+heads up: auto renewal charged after i cancelled. blocking our workflow right now (ref #1031),account,high
+"requesting custom date range in reports [#1566], blocking our workflow right now",account,medium
+"dashboard charts are not loading properly [#1864], please check when convenient",billing,medium
+need help - requesting an itemized receipt for accounting (#1723) - seeing this on chrome and edge,feature_request,high
+"hi support, syncing data takes too long and times out. blocking our workflow right now (ref #1087)",feature_request,low
+heads up: api returning 500 error on webhook requests. please check when convenient (ref #1215),feature_request,high
+need help - looking to deactivate my user profile. blocking our workflow right now (ref #1706),account,urgent
+quick question: want to update registered email address (#1843) - blocking our workflow right now,technical,low
+support request: need a refund for duplicate subscription payment (#1759) - let me know what you need,technical,medium
+"would love bulk csv import for tickets [#1417], tried refreshing and still same",account,medium
+"please add dark mode to the web portal [#1858], tried refreshing and still same",technical,low
+"authenticator app reset needed for my login [#1410], seeing this on chrome and edge",technical,medium
+need help - want to update registered email address (#1153) - tried refreshing and still same,account,urgent
+"need to add two factor authentication [#1671], please check when convenient",account,low
+"add keyboard shortcuts for faster navigation [#1475], let me know what you need",billing,medium
+"app crashes immediately after opening on mobile [#1718], seeing this on chrome and edge",billing,medium
+"hi support, authenticator app reset needed for my login (#1231) - tried refreshing and still same",technical,medium
+quick question: looking to deactivate my user profile (#1808) - happened again today,billing,low
+support request: session logs out unexpectedly every few minutes (#1860) - seeing this on chrome and edge,billing,high
+support request: unable to transfer account ownership to colleague. seeing this on chrome and edge (ref #1750),account,medium
+support request: would love bulk csv import for tickets. happened again today (ref #1900),technical,high
+"can we get slack notifications for alerts [#1185], tried refreshing and still same",feature_request,high
+need help - team member invite link expired (#1783) - blocking our workflow right now,feature_request,medium
