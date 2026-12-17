@@ -1,0 +1,3 @@
+Classify the support ticket into category (Billing, Technical, Account) and priority (Low, Medium, High).
+Ticket: {ticket_text}
+Answer:

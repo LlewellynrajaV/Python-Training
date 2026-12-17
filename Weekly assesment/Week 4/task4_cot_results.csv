@@ -1,0 +1,6 @@
+problem_id,expected,direct_correct,cot_correct,direct_output,cot_output_tail
+WP1,44,True,True,44,Final Answer: 44
+WP2,270,False,True,300,Final Answer: 270
+WP3,24,True,True,24,Final Answer: 24
+WP4,24,True,True,24,Final Answer: 24
+WP5,400,True,True,400,Final Answer: 400
